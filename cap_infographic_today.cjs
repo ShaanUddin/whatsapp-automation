@@ -1,0 +1,28 @@
+const puppeteer = require('./carousel-routine/node_modules/puppeteer');
+const fs = require('fs');
+const path = require('path');
+
+(async () => {
+  console.log('Starting NexisGrow infographic screenshot...');
+  const browser = await puppeteer.launch({
+    headless: true,
+    args: ['--no-sandbox', '--disable-setuid-sandbox'],
+  });
+  const page = await browser.newPage();
+  await page.setViewport({ width: 1080, height: 1080, deviceScaleFactor: 1 });
+  
+  const htmlPath = path.join(__dirname, 'linkedin-infographic.html');
+  const htmlContent = fs.readFileSync(htmlPath, 'utf8');
+  await page.setContent(htmlContent, { waitUntil: 'domcontentloaded' });
+  
+  // Wait for fonts/layout
+  await page.evaluate(() => document.fonts.ready);
+  
+  const d = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+  const outputPath = path.join(__dirname, `linkedin-infographic-${d}.png`);
+  await page.screenshot({ path: outputPath, clip: { x:0, y:0, width:1080, height:1080 } });
+  console.log(`Screenshot saved to ${outputPath}`);
+  
+  await browser.close();
+  console.log('Browser closed.');
+})();

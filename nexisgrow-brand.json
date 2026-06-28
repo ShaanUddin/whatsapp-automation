@@ -1,0 +1,134 @@
+{
+  "brand_name": "NexisGrow",
+  "tagline": "Naukri ki baat, NexisGrow ke saath.",
+  "website": "https://nexisgrow.com/",
+  "urls": {
+    "jobs": "https://nexisgrow.com/jobs",
+    "freshers_jobs": "https://nexisgrow.com/jobs/freshers",
+    "tech_jobs": "https://nexisgrow.com/jobs/tech",
+    "non_tech_jobs": "https://nexisgrow.com/jobs/non-tech",
+    "data_science_jobs": "https://nexisgrow.com/jobs/data-science-analytics",
+    "cybersecurity_jobs": "https://nexisgrow.com/jobs/cybersecurity",
+    "resume_builder": "https://nexisresume.nexisgrow.com/",
+    "certifications": "https://getcertified.nexisgrow.com/",
+    "query_form": "https://nexisgrow.com/nero",
+    "whatsapp_channel": "https://whatsapp.com/channel/0029VatAYQHK0IBs25IhrF06",
+    "instagram": "https://www.instagram.com/nexisgrow?igsh=azN2bnZvZnI1MnNj",
+    "linkedin_page": "https://www.linkedin.com/company/nexisgrowconnect/",
+    "linkedin_admin_dashboard": "https://www.linkedin.com/company/109531422/admin/dashboard/",
+    "linkedin_schedule_url": "https://www.linkedin.com/company/109531422/admin/page-posts/published/?share=true"
+  },
+  "contact": {
+    "email": "info@nexisgrow.com"
+  },
+  "logo": {
+    "path": "assets/nexisgrow/logo.png",
+    "url": "",
+    "alt": "NexisGrow",
+    "width_carousel_px": 120,
+    "width_infographic_px": 140
+  },
+  "colors": {
+    "primary_red": "#E30613",
+    "dark_gray": "#2C2C2C",
+    "black": "#000000",
+    "white": "#FFFFFF",
+    "light_gray": "#F5F5F5",
+    "medium_gray": "#666666"
+  },
+  "fonts": {
+    "heading": "Poppins",
+    "body": "Inter",
+    "fallback": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif"
+  },
+  "hashtags": [
+    "#NexisGrow",
+    "#FreshersJobs",
+    "#CareerGrowth",
+    "#JobSearchIndia",
+    "#ResumeTips",
+    "#InterviewPreparation",
+    "#PrivateJobs",
+    "#StudentCareers",
+    "#HiringUpdate",
+    "#NaukriKiBaat",
+    "#LinkedInForFreshers",
+    "#CareerRoadmap",
+    "#JobSearchTips",
+    "#RecruiterTips"
+  ],
+  "ctas": [
+    "Follow NexisGrow for verified job updates and career guidance.",
+    "Visit NexisGrow for verified private jobs.",
+    "Build your ATS-ready resume on NexisGrow Resume Builder.",
+    "Save this before your next interview.",
+    "Share this with a friend who is applying for jobs.",
+    "Comment \"JOBS\" if you want more fresher hiring updates.",
+    "Join our WhatsApp channel for daily job alerts.",
+    "Naukri ki baat, NexisGrow ke saath."
+  ],
+  "banned_ctas": [
+    "Guaranteed placement",
+    "100% job assured",
+    "Apply urgently",
+    "Limited seats"
+  ],
+  "target_locations_primary": [
+    "Uttar Pradesh",
+    "Prayagraj",
+    "Lucknow",
+    "Kanpur",
+    "Varanasi",
+    "Delhi NCR",
+    "Noida",
+    "Gurgaon",
+    "Bangalore",
+    "Hyderabad",
+    "Pune",
+    "Mumbai"
+  ],
+  "content_pillars": {
+    "monday": "Hiring Radar",
+    "tuesday": "Resume Clinic",
+    "wednesday": "Skill Sprint",
+    "thursday": "Interview Vault",
+    "friday": "Salary Decode",
+    "saturday": "Company Spotlight",
+    "sunday": "Founder Note"
+  },
+  "daily_outputs": [
+    "Hiring Radar post",
+    "Resume Clinic post",
+    "Skill Sprint post",
+    "Interview Vault post",
+    "Salary Decode post",
+    "Company Spotlight post",
+    "Founder Note post",
+    "Poll",
+    "Carousel idea",
+    "Infographic idea",
+    "Suggested hashtags",
+    "Best post to publish first"
+  ],
+  "research_sources": {
+    "job_sources": [
+      "Company career pages",
+      "LinkedIn Jobs",
+      "Google Jobs",
+      "Naukri",
+      "Indeed",
+      "Foundit",
+      "Internshala",
+      "Freshersworld"
+    ],
+    "reports": [
+      "LinkedIn Workforce Report",
+      "NASSCOM",
+      "TeamLease",
+      "Indeed Hiring Report",
+      "Foundit Insights Tracker",
+      "AmbitionBox",
+      "Glassdoor"
+    ]
+  }
+}

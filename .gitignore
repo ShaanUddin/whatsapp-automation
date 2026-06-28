@@ -1,0 +1,44 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Browser / auth sessions
+.linkedin-profile/
+.agent-browser/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Generated content & local pipeline outputs
+slack_downloads/
+scheduled_history.json
+nexisgrow_schedule.json
+nexisgrow_schedule_test.json
+career_intel.json
+carousel_data.json
+infographic_data.json
+linkedin_posts_*.txt
+linkedin_posts_today.txt
+linkedin-infographic.html
+linkedin-infographic-*.png
+carousel-routine/output/
+carousel-routine/temp/
+*.pdf
+
+# Keep sample outputs
+!sample-outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.cursor/
+.vscode/
+*.log
